@@ -1,0 +1,13 @@
+﻿convenio_id,nome_convenio,prazo_contratual_dias,probabilidade_glosa,perfil_pagamento
+COV001,VidaPlena,20,0.0961139701990353,Atrasado
+COV002,SaudeMais,60,0.09860643052769538,Regular
+COV003,BemEstar,45,0.032811363267554586,Regular
+COV004,MedPrime,30,0.0650385937895567,Pontual
+COV005,Unisaude,30,0.05707980242325812,Atrasado
+COV006,ClinicaTotal,60,0.11267649888486017,Atrasado
+COV007,ProtegeSaude,20,0.08438651200806645,Regular
+COV008,IdealMed,45,0.10227616132708299,Pontual
+COV009,NacionalSaude,20,0.0643414198827331,Regular
+COV010,PrevMed,20,0.04272387217847769,Pontual
+COV011,MasterVida,45,0.07545847870158348,Pontual
+COV012,IntegralSaude,60,0.02638172561041753,Regular

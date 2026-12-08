@@ -1,0 +1,6 @@
+﻿unidade_id,nome_unidade,tipo_unidade
+UNI001,Unidade Central,Hospital
+UNI002,Unidade Norte,Clinica
+UNI003,Unidade Sul,Clinica
+UNI004,Unidade Leste,Centro Diagnostico
+UNI005,Unidade Oeste,Hospital

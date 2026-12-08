@@ -1,0 +1,152 @@
+﻿glosa_id,fatura_id,convenio_id,data_glosa,motivo_glosa,status_glosa,valor_glosado
+GLO000001,FAT03614,COV001,2024-01-29,Documentacao incompleta,Em analise,49.73
+GLO000006,FAT04100,COV001,2024-02-25,Procedimento nao autorizado,Mantida,1374.53
+GLO000003,FAT01684,COV001,2024-03-05,Documentacao incompleta,Mantida,172.59
+GLO000002,FAT04333,COV006,2024-03-12,Dados cadastrais incorretos,Mantida,212.42
+GLO000009,FAT00966,COV010,2024-03-12,Erro de codificacao,Em analise,110.46
+GLO000010,FAT03449,COV001,2024-03-12,Erro de codificacao,Em analise,16.84
+GLO000004,FAT02201,COV003,2024-03-15,Divergencia contratual,Em analise,14.74
+GLO000007,FAT00784,COV001,2024-03-16,Erro de codificacao,Em analise,317.27
+GLO000005,FAT01120,COV012,2024-04-06,Procedimento nao autorizado,Em analise,114.89
+GLO000008,FAT04260,COV002,2024-04-16,Divergencia contratual,Mantida,46.21
+GLO000017,FAT04857,COV001,2024-04-18,Documentacao incompleta,Em analise,117.9
+GLO000015,FAT00640,COV005,2024-04-27,Erro de codificacao,Em analise,66.61
+GLO000013,FAT03188,COV005,2024-04-28,Duplicidade de cobranca,Em analise,8551.07
+GLO000021,FAT02025,COV007,2024-05-12,Documentacao incompleta,Em analise,121.12
+GLO000011,FAT03738,COV002,2024-05-14,Documentacao incompleta,Em analise,1064.25
+GLO000012,FAT00379,COV006,2024-05-15,Documentacao incompleta,Mantida,22.19
+GLO000016,FAT02563,COV011,2024-05-21,Dados cadastrais incorretos,Mantida,60.42
+GLO000019,FAT01795,COV011,2024-05-24,Dados cadastrais incorretos,Em analise,319.49
+GLO000020,FAT00358,COV003,2024-05-24,Dados cadastrais incorretos,Em analise,84.81
+GLO000018,FAT03627,COV002,2024-05-30,Erro de codificacao,Em analise,15.46
+GLO000014,FAT04240,COV006,2024-05-31,Dados cadastrais incorretos,Mantida,92.7
+GLO000025,FAT02989,COV009,2024-06-15,Dados cadastrais incorretos,Em analise,52.91
+GLO000023,FAT03144,COV008,2024-06-16,Dados cadastrais incorretos,Em analise,2999.5
+GLO000024,FAT03189,COV006,2024-06-20,Divergencia contratual,Em analise,14.72
+GLO000022,FAT03248,COV006,2024-07-07,Dados cadastrais incorretos,Em analise,8.1
+GLO000029,FAT01779,COV001,2024-07-09,Erro de codificacao,Em analise,43.13
+GLO000033,FAT04313,COV001,2024-07-15,Procedimento nao autorizado,Mantida,33.5
+GLO000030,FAT03411,COV007,2024-07-16,Duplicidade de cobranca,Em analise,394.86
+GLO000028,FAT03416,COV011,2024-08-07,Divergencia contratual,Mantida,77.14
+GLO000027,FAT04936,COV006,2024-08-12,Procedimento nao autorizado,Em analise,1141.84
+GLO000026,FAT02463,COV006,2024-08-14,Duplicidade de cobranca,Em analise,107.29
+GLO000032,FAT02969,COV006,2024-08-27,Divergencia contratual,Em analise,576.92
+GLO000039,FAT03118,COV001,2024-08-27,Documentacao incompleta,Mantida,41.96
+GLO000031,FAT03121,COV006,2024-08-28,Dados cadastrais incorretos,Em analise,2354.84
+GLO000034,FAT02581,COV008,2024-09-03,Divergencia contratual,Em analise,62.45
+GLO000038,FAT03532,COV005,2024-09-03,Procedimento nao autorizado,Em analise,21.19
+GLO000035,FAT04715,COV002,2024-09-23,Divergencia contratual,Mantida,170.96
+GLO000044,FAT00586,COV001,2024-09-28,Duplicidade de cobranca,Em analise,151.12
+GLO000036,FAT04519,COV002,2024-10-05,Duplicidade de cobranca,Em analise,106.49
+GLO000043,FAT04416,COV001,2024-10-05,Documentacao incompleta,Mantida,30.49
+GLO000047,FAT04207,COV007,2024-10-10,Procedimento nao autorizado,Mantida,152.05
+GLO000037,FAT02481,COV008,2024-10-10,Divergencia contratual,Em analise,2253.99
+GLO000045,FAT04593,COV011,2024-10-17,Divergencia contratual,Mantida,24.96
+GLO000052,FAT04890,COV007,2024-10-18,Documentacao incompleta,Em analise,27.95
+GLO000040,FAT00954,COV008,2024-10-25,Dados cadastrais incorretos,Em analise,31.23
+GLO000046,FAT01733,COV011,2024-11-01,Duplicidade de cobranca,Mantida,139.43
+GLO000041,FAT02107,COV008,2024-11-02,Divergencia contratual,Em analise,28.53
+GLO000042,FAT01516,COV006,2024-11-03,Dados cadastrais incorretos,Em analise,38.27
+GLO000053,FAT01208,COV001,2024-11-08,Documentacao incompleta,Mantida,169.76
+GLO000048,FAT03788,COV003,2024-11-23,Duplicidade de cobranca,Mantida,33.55
+GLO000057,FAT02689,COV007,2024-12-05,Duplicidade de cobranca,Em analise,69.02
+GLO000060,FAT02010,COV009,2024-12-05,Dados cadastrais incorretos,Em analise,28.3
+GLO000051,FAT01996,COV002,2024-12-07,Procedimento nao autorizado,Em analise,150.5
+GLO000049,FAT02131,COV006,2024-12-10,Duplicidade de cobranca,Em analise,24.54
+GLO000050,FAT00141,COV006,2024-12-11,Erro de codificacao,Em analise,222.25
+GLO000056,FAT02449,COV008,2024-12-21,Dados cadastrais incorretos,Em analise,103.11
+GLO000054,FAT04266,COV006,2024-12-23,Documentacao incompleta,Mantida,1132.98
+GLO000059,FAT00215,COV008,2024-12-29,Duplicidade de cobranca,Em analise,1717.56
+GLO000062,FAT01781,COV004,2024-12-30,Documentacao incompleta,Em analise,38.48
+GLO000070,FAT04546,COV001,2025-01-02,Procedimento nao autorizado,Em analise,50.11
+GLO000066,FAT02097,COV009,2025-01-03,Documentacao incompleta,Em analise,160.57
+GLO000055,FAT04586,COV008,2025-01-04,Dados cadastrais incorretos,Mantida,37.73
+GLO000061,FAT02902,COV002,2025-01-09,Erro de codificacao,Em analise,25.03
+GLO000069,FAT03226,COV001,2025-01-13,Procedimento nao autorizado,Em analise,100.69
+GLO000058,FAT01575,COV011,2025-01-13,Erro de codificacao,Mantida,2606.38
+GLO000065,FAT00875,COV011,2025-01-30,Divergencia contratual,Em analise,246.88
+GLO000064,FAT00225,COV012,2025-02-07,Documentacao incompleta,Em analise,149.27
+GLO000063,FAT00979,COV006,2025-02-07,Documentacao incompleta,Em analise,250.99
+GLO000073,FAT04578,COV007,2025-02-11,Duplicidade de cobranca,Em analise,36.75
+GLO000072,FAT03786,COV008,2025-02-13,Erro de codificacao,Mantida,48.45
+GLO000068,FAT04421,COV008,2025-02-17,Documentacao incompleta,Em analise,134.48
+GLO000075,FAT04066,COV004,2025-02-21,Documentacao incompleta,Em analise,61.47
+GLO000071,FAT02399,COV002,2025-02-23,Procedimento nao autorizado,Em analise,1799.45
+GLO000067,FAT02956,COV002,2025-02-25,Procedimento nao autorizado,Em analise,33.69
+GLO000076,FAT03880,COV003,2025-03-01,Documentacao incompleta,Mantida,6.47
+GLO000074,FAT00393,COV011,2025-03-06,Erro de codificacao,Mantida,111.2
+GLO000078,FAT01626,COV002,2025-03-24,Documentacao incompleta,Mantida,129.08
+GLO000077,FAT01105,COV003,2025-03-25,Procedimento nao autorizado,Mantida,13.89
+GLO000079,FAT02417,COV012,2025-03-26,Procedimento nao autorizado,Em analise,807.88
+GLO000088,FAT03318,COV001,2025-03-29,Dados cadastrais incorretos,Em analise,22.05
+GLO000090,FAT04878,COV001,2025-03-31,Dados cadastrais incorretos,Em analise,43.53
+GLO000083,FAT01604,COV004,2025-04-01,Dados cadastrais incorretos,Em analise,55.66
+GLO000087,FAT00617,COV007,2025-04-07,Duplicidade de cobranca,Mantida,23.7
+GLO000089,FAT02130,COV001,2025-04-09,Erro de codificacao,Mantida,28.0
+GLO000082,FAT03854,COV002,2025-04-11,Duplicidade de cobranca,Mantida,30.89
+GLO000081,FAT04069,COV002,2025-04-15,Procedimento nao autorizado,Em analise,3573.74
+GLO000093,FAT02569,COV009,2025-04-16,Divergencia contratual,Em analise,10.89
+GLO000091,FAT02123,COV001,2025-04-20,Procedimento nao autorizado,Em analise,13.3
+GLO000080,FAT00687,COV006,2025-04-24,Procedimento nao autorizado,Mantida,132.65
+GLO000084,FAT00270,COV006,2025-04-27,Procedimento nao autorizado,Em analise,34.28
+GLO000086,FAT04103,COV008,2025-04-28,Documentacao incompleta,Em analise,58.54
+GLO000092,FAT02632,COV007,2025-04-29,Documentacao incompleta,Em analise,218.72
+GLO000094,FAT01151,COV001,2025-05-02,Duplicidade de cobranca,Em analise,51.32
+GLO000096,FAT00598,COV010,2025-05-08,Duplicidade de cobranca,Em analise,661.98
+GLO000085,FAT03601,COV012,2025-05-08,Procedimento nao autorizado,Em analise,82.51
+GLO000097,FAT01357,COV003,2025-06-03,Dados cadastrais incorretos,Mantida,57.6
+GLO000098,FAT03636,COV011,2025-06-16,Divergencia contratual,Em analise,36.89
+GLO000095,FAT01051,COV011,2025-06-17,Erro de codificacao,Mantida,5.4
+GLO000102,FAT01753,COV005,2025-06-30,Divergencia contratual,Em analise,171.97
+GLO000101,FAT03869,COV008,2025-07-04,Divergencia contratual,Mantida,81.06
+GLO000100,FAT03213,COV002,2025-07-07,Duplicidade de cobranca,Em analise,49.3
+GLO000109,FAT02007,COV001,2025-07-15,Duplicidade de cobranca,Em analise,367.28
+GLO000106,FAT02293,COV005,2025-07-17,Divergencia contratual,Em analise,208.93
+GLO000108,FAT03776,COV001,2025-07-18,Procedimento nao autorizado,Em analise,102.03
+GLO000099,FAT03948,COV006,2025-07-19,Documentacao incompleta,Mantida,109.16
+GLO000111,FAT01664,COV005,2025-07-21,Procedimento nao autorizado,Mantida,15.3
+GLO000105,FAT03871,COV011,2025-07-29,Procedimento nao autorizado,Mantida,4243.06
+GLO000115,FAT01614,COV007,2025-08-03,Erro de codificacao,Em analise,2548.03
+GLO000110,FAT04626,COV004,2025-08-11,Procedimento nao autorizado,Em analise,16.49
+GLO000114,FAT02545,COV001,2025-08-14,Documentacao incompleta,Mantida,17.17
+GLO000103,FAT03916,COV002,2025-08-14,Divergencia contratual,Em analise,8.58
+GLO000104,FAT02121,COV006,2025-08-15,Procedimento nao autorizado,Mantida,432.01
+GLO000116,FAT04289,COV001,2025-08-20,Erro de codificacao,Em analise,21.45
+GLO000113,FAT02454,COV004,2025-08-20,Erro de codificacao,Em analise,189.93
+GLO000112,FAT01005,COV005,2025-08-25,Erro de codificacao,Em analise,367.32
+GLO000107,FAT01959,COV006,2025-08-26,Divergencia contratual,Mantida,153.47
+GLO000121,FAT01354,COV001,2025-08-26,Procedimento nao autorizado,Mantida,238.15
+GLO000119,FAT03855,COV009,2025-08-27,Documentacao incompleta,Mantida,14.66
+GLO000117,FAT01631,COV006,2025-09-27,Dados cadastrais incorretos,Em analise,29.32
+GLO000126,FAT03461,COV007,2025-09-29,Dados cadastrais incorretos,Em analise,56.07
+GLO000118,FAT01666,COV008,2025-10-01,Erro de codificacao,Mantida,29.6
+GLO000120,FAT02749,COV002,2025-10-02,Documentacao incompleta,Em analise,9.64
+GLO000122,FAT01945,COV005,2025-10-02,Dados cadastrais incorretos,Mantida,159.33
+GLO000123,FAT04465,COV006,2025-10-10,Duplicidade de cobranca,Mantida,33.51
+GLO000129,FAT02452,COV005,2025-10-17,Erro de codificacao,Mantida,71.09
+GLO000130,FAT04082,COV004,2025-10-25,Documentacao incompleta,Em analise,56.13
+GLO000124,FAT01783,COV006,2025-10-27,Divergencia contratual,Em analise,17.14
+GLO000131,FAT04498,COV004,2025-11-02,Dados cadastrais incorretos,Mantida,170.25
+GLO000134,FAT04270,COV007,2025-11-02,Dados cadastrais incorretos,Mantida,79.46
+GLO000127,FAT02724,COV008,2025-11-04,Procedimento nao autorizado,Em analise,42.58
+GLO000132,FAT02422,COV003,2025-11-06,Divergencia contratual,Em analise,255.66
+GLO000125,FAT03830,COV002,2025-11-12,Erro de codificacao,Em analise,71.36
+GLO000128,FAT04259,COV006,2025-11-19,Dados cadastrais incorretos,Em analise,4958.29
+GLO000137,FAT04580,COV007,2025-12-15,Erro de codificacao,Em analise,16.1
+GLO000139,FAT03840,COV001,2025-12-16,Dados cadastrais incorretos,Mantida,147.32
+GLO000133,FAT02038,COV002,2025-12-19,Procedimento nao autorizado,Em analise,133.51
+GLO000141,FAT03379,COV004,2025-12-25,Erro de codificacao,Em analise,200.39
+GLO000138,FAT04928,COV005,2025-12-27,Dados cadastrais incorretos,Em analise,285.25
+GLO000145,FAT02539,COV001,2025-12-29,Erro de codificacao,Em analise,48.43
+GLO000140,FAT03253,COV005,2026-01-03,Divergencia contratual,Em analise,32.06
+GLO000135,FAT03760,COV002,2026-01-04,Divergencia contratual,Em analise,42.25
+GLO000142,FAT00135,COV005,2026-01-06,Divergencia contratual,Em analise,10.16
+GLO000136,FAT02041,COV006,2026-01-08,Dados cadastrais incorretos,Em analise,101.28
+GLO000147,FAT04541,COV007,2026-01-14,Dados cadastrais incorretos,Mantida,658.78
+GLO000151,FAT01286,COV009,2026-01-27,Documentacao incompleta,Mantida,14.75
+GLO000148,FAT04658,COV001,2026-02-01,Erro de codificacao,Mantida,112.83
+GLO000150,FAT01560,COV001,2026-02-05,Duplicidade de cobranca,Mantida,29.8
+GLO000143,FAT01150,COV008,2026-02-11,Duplicidade de cobranca,Em analise,164.26
+GLO000144,FAT02608,COV006,2026-03-01,Divergencia contratual,Em analise,1935.47
+GLO000146,FAT03159,COV006,2026-03-20,Erro de codificacao,Em analise,133.55
+GLO000149,FAT03474,COV006,2026-03-23,Procedimento nao autorizado,Mantida,161.27
