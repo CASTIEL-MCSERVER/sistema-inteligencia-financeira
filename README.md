@@ -66,7 +66,7 @@ sistema-inteligencia-financeira/
 ```
 
 ## 6. Análises desenvolvidas
-![Dashboard Power BI](powerBi/dashboard.png)
+![Dashboard Power BI](powerBi/dashboard.png.pdf)
 O projeto contempla:
 
 - Evolução mensal do faturamento.
