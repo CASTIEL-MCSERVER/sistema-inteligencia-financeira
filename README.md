@@ -53,8 +53,8 @@ sistema-inteligencia-financeira/
 │   └── 01_analise_exploratoria.ipynb
 │
 ├── powerBi/
-│   └── DASHBASE_01.pbix
-│
+│   ──└ dashboard.png.pbix
+│     └ dashboard.png.jpg
 ├── src/
 │   ├── gerar_base.py
 │   ├── gerar_glosas.py
