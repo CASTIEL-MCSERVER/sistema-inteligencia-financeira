@@ -66,7 +66,6 @@ sistema-inteligencia-financeira/
 ```
 
 ## 6. Análises desenvolvidas
-![Dashboard Power BI](powerBi/dashboard.png.pdf)
 O projeto contempla:
 
 - Evolução mensal do faturamento.
@@ -77,7 +76,12 @@ O projeto contempla:
 - Análise de glosas por motivo e convênio.
 - Comparação entre saldo em aberto e saldo vencido há mais de 90 dias.
 - Faturamento por unidade.
+![Dashboard Power BI](powerBi/dashboard.png.jpg)
+# 7. Resultados e visão gerencial
+Os indicadores permitem identificar a concentração de recebíveis antigos, avaliar a recuperação financeira e priorizar cobranças.
 
-## 7. Resultados e visão gerencial
+# 8. Observações sobre os dados
+Projeto desenvolvido com dados sintéticos para fins educacionais e demonstração de competências técnicas. Os valores não representam uma empresa real.
 
-Os indicadores permitem identificar a concentração de recebíveis antigos, avaliar o desempenho
+# 9. Autor
+Projeto de portfólio em Estatística, Ciência de Dados e Business Intelligence.
